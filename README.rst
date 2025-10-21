@@ -1,4 +1,4 @@
-.. This file was converted from sources (**/*.rst).  DO NOT EDIT THIS MANUALLY.
+me. This file was converted from sources (**/*.rst).  DO NOT EDIT THIS MANUALLY.
 
 =================
 python-anyconfig
